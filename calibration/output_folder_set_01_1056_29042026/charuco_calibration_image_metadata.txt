@@ -1,0 +1,151 @@
+Camera Image Metadata Report
+==============================
+Generated at (UTC): 2026-04-29T11:41:03Z
+Images found: 19
+
+Metadata summary:
+- Make: ['samsung']
+- Model: ['Galaxy A55 5G']
+- LensModel: N/A
+- FocalLength: N/A
+- FocalLengthIn35mmFilm: N/A
+- ExposureTime: N/A
+- FNumber: N/A
+- ISOSpeedRatings: N/A
+- PhotographicSensitivity: N/A
+- DateTimeOriginal: N/A
+
+Per-image details:
+
+[20260429_100458.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100458.jpg
+  size_bytes: 3370093
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100500.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100500.jpg
+  size_bytes: 3378692
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100507.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100507.jpg
+  size_bytes: 3508027
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100514.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100514.jpg
+  size_bytes: 3584029
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100517.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100517.jpg
+  size_bytes: 3491598
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100519.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100519.jpg
+  size_bytes: 3490792
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100523.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100523.jpg
+  size_bytes: 3374331
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100525.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100525.jpg
+  size_bytes: 3349811
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100527.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100527.jpg
+  size_bytes: 3377994
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100529.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100529.jpg
+  size_bytes: 3415814
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100532.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100532.jpg
+  size_bytes: 3502826
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100534.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100534.jpg
+  size_bytes: 3479003
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100536.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100536.jpg
+  size_bytes: 3451427
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100539.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100539.jpg
+  size_bytes: 3431243
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100542.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100542.jpg
+  size_bytes: 3375595
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100544.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100544.jpg
+  size_bytes: 3300384
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100550.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100550.jpg
+  size_bytes: 3306760
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100551.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100551.jpg
+  size_bytes: 3309025
+  format: JPEG
+  width: 4080
+  height: 1884
+
+[20260429_100553.jpg]
+  path: calibration\set_01_1056_29042026\20260429_100553.jpg
+  size_bytes: 3451197
+  format: JPEG
+  width: 4080
+  height: 1884

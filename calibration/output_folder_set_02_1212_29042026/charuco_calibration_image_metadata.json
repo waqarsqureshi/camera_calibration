@@ -1,0 +1,442 @@
+{
+  "generated_at_utc": "2026-04-29T11:41:07Z",
+  "images_found": 21,
+  "camera_metadata_summary": {
+    "Make": [
+      "samsung"
+    ],
+    "Model": [
+      "Galaxy A55 5G"
+    ],
+    "LensModel": [],
+    "FocalLength": [],
+    "FocalLengthIn35mmFilm": [],
+    "ExposureTime": [],
+    "FNumber": [],
+    "ISOSpeedRatings": [],
+    "PhotographicSensitivity": [],
+    "DateTimeOriginal": []
+  },
+  "images": [
+    {
+      "file_name": "20260429_122117.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122117.jpg",
+      "file_size_bytes": 3461816,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:17",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122121.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122121.jpg",
+      "file_size_bytes": 3477438,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:22",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122125.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122125.jpg",
+      "file_size_bytes": 3407594,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:25",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122128.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122128.jpg",
+      "file_size_bytes": 3324575,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:28",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122131.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122131.jpg",
+      "file_size_bytes": 3360531,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:31",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122137.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122137.jpg",
+      "file_size_bytes": 3253389,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:37",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122141.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122141.jpg",
+      "file_size_bytes": 3297089,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:41",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122148.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122148.jpg",
+      "file_size_bytes": 3310321,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:48",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122152.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122152.jpg",
+      "file_size_bytes": 3282576,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:52",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122156.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122156.jpg",
+      "file_size_bytes": 3312323,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:21:56",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122203.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122203.jpg",
+      "file_size_bytes": 3239652,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:03",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122209.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122209.jpg",
+      "file_size_bytes": 3233563,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:09",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122212.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122212.jpg",
+      "file_size_bytes": 3376150,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:12",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122220.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122220.jpg",
+      "file_size_bytes": 3557012,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 8,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:20",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122232.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122232.jpg",
+      "file_size_bytes": 3220210,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:32",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122235.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122235.jpg",
+      "file_size_bytes": 3341326,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:35",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122238.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122238.jpg",
+      "file_size_bytes": 3216979,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:38",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122251.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122251.jpg",
+      "file_size_bytes": 3194958,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:51",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122256.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122256.jpg",
+      "file_size_bytes": 3287112,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:56",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122259.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122259.jpg",
+      "file_size_bytes": 3428153,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:22:59",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    },
+    {
+      "file_name": "20260429_122304.jpg",
+      "file_path": "calibration\\set_02_1212_29042026\\20260429_122304.jpg",
+      "file_size_bytes": 3241611,
+      "format": "JPEG",
+      "width": 4080,
+      "height": 1884,
+      "exif": {
+        "ResolutionUnit": 2,
+        "ExifOffset": 206,
+        "Make": "samsung",
+        "Model": "Galaxy A55 5G",
+        "Software": "A556EXXSECZD1",
+        "Orientation": 6,
+        "YCbCrPositioning": 1,
+        "DateTime": "2026:04:29 12:23:04",
+        "XResolution": "72.0",
+        "YResolution": "72.0"
+      }
+    }
+  ]
+}

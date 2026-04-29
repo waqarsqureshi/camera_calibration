@@ -1,0 +1,63 @@
+{
+  "rms_reprojection_error": 0.7869736286905931,
+  "images_found": 18,
+  "images_used": 18,
+  "image_size": {
+    "width": 1884,
+    "height": 4080
+  },
+  "board": {
+    "squares_x": 9,
+    "squares_y": 6,
+    "square_length": 41.05,
+    "marker_length": 30.78,
+    "board_width_mm_measured": 369.45,
+    "board_width_mm_from_square_length": 369.45,
+    "dictionary": "DICT_5X5_250"
+  },
+  "camera_matrix": [
+    [
+      2833.113489854637,
+      0.0,
+      932.2149314414555
+    ],
+    [
+      0.0,
+      2833.64855481099,
+      2047.325032103367
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    [
+      0.16799283699447204,
+      -0.492434753860711,
+      0.0015444110846163524,
+      -0.0009317271792743623,
+      0.43591375834515417
+    ]
+  ],
+  "rvec_count": 18,
+  "tvec_count": 18,
+  "camera_metadata_summary": {
+    "Make": [
+      "samsung"
+    ],
+    "Model": [
+      "Galaxy A55 5G"
+    ],
+    "LensModel": [],
+    "FocalLength": [],
+    "FocalLengthIn35mmFilm": [],
+    "ExposureTime": [],
+    "FNumber": [],
+    "ISOSpeedRatings": [],
+    "PhotographicSensitivity": [],
+    "DateTimeOriginal": []
+  },
+  "images_dir_used": "calibration\\set_03_1248_29042026"
+}

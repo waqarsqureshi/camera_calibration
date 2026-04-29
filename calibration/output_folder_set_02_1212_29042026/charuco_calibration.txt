@@ -1,0 +1,26 @@
+ChArUco Camera Calibration Report
+====================================
+RMS reprojection error (pixels): 1.059957
+Images used/found: 21 / 21
+Image size: 1884 x 4080
+
+Board settings:
+- squares_x: 9
+- squares_y: 6
+- square_length: 41.05
+- marker_length: 30.78
+- dictionary: DICT_5X5_250
+- board_width_mm_measured: 369.45
+- board_width_mm_from_square_length: 369.45
+
+Camera matrix:
+   2831.012339     0.000000   954.083178
+      0.000000  2828.897738  2055.915670
+      0.000000     0.000000     1.000000
+
+Distortion coefficients:
+      0.161447    -0.441042     0.002449     0.001292     0.396604
+
+Camera metadata summary:
+- Make: ['samsung']
+- Model: ['Galaxy A55 5G']
